@@ -20,7 +20,7 @@ A full-stack data analytics pipeline for monitoring café reviews and social med
 
 The system follows a Lambda Architecture pattern, supporting both batch processing (for historical analysis) and stream processing (for real-time insights).
 
-```mermaid
+
 graph TB
     subgraph "Data Sources"
         A1[Google Maps]
@@ -64,7 +64,7 @@ graph TB
     D2 --> C1
     
     C1 --> E1
-```
+
 
 ### Key Technologies
 -   **Language**: Python 3.9+ (Compatible with 3.14 via workarounds)
